@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adesão CPA Vianna 2026.2 – Docentes</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Playfair+Display&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* Identidade Vianna Júnior: azul #1B264B, vermelho #DA2128, cinza #E6E6E6; Bebas Neue, Playfair Display e Roboto. */
+:root{--az:#1B264B;--vm:#DA2128;--cz:#E6E6E6;--bg:#F4F5F8;--card:#FFFFFF;--fg:#1B264B;--mu:#5B6480;--ln:#E3E5EC;--track:#E9EBF1;
+--ok:#1A7F37;--warn:#9A6700;--bad:#CF222E;--day:#1B264B;
+--f-tit:'Bebas Neue',Impact,sans-serif;--f-sub:'Playfair Display',Georgia,serif;--f-txt:Roboto,system-ui,sans-serif}
+@media (prefers-color-scheme: dark){:root{--bg:#10162D;--card:#18213F;--fg:#EEF0F6;--mu:#A9B0C6;--ln:#2A3459;--track:#2A3459;--ok:#4AC26B;--warn:#D4A72C;--bad:#FF7B72;--day:#8FA3E0;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 var(--f-txt)}
+.wrap{max-width:1100px;margin:0 auto;padding:24px 16px 48px;display:flex;flex-direction:column;gap:28px}
+.band{background:var(--az);color:#FEFEFE;border-radius:12px;border-bottom:4px solid var(--vm);padding:22px 26px;display:flex;flex-wrap:wrap;gap:22px;align-items:center}
+.band img{height:64px;width:auto;max-width:100%}
+.band .hd{flex:1 1 280px;min-width:0}
+.over{margin:0;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#F3A3A6;font-weight:500}
+h1{font-family:var(--f-tit);font-weight:400;font-size:2.6rem;line-height:1;margin:4px 0 0;letter-spacing:.02em}
+.band .lede{margin:6px 0 0;color:#D5D9E5}
+.take{margin:0;font-family:var(--f-sub);font-size:1.15rem;border-left:3px solid var(--vm);padding-left:14px}
+.stamp{font-size:13px;color:var(--mu)}
+h2{font-family:var(--f-sub);font-weight:400;font-size:1.5rem;margin:0 0 12px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.tile{background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:18px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.lab{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--vm);font-weight:500}
+.big{font-family:var(--f-sub);font-size:2.3rem;line-height:1.1;font-variant-numeric:tabular-nums}
+.sub{font-size:13px;color:var(--mu);font-variant-numeric:tabular-nums}
+.meter{height:8px;border-radius:4px;background:var(--track);overflow:hidden}
+.meter i{display:block;height:100%;border-radius:4px}
+.card{background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:18px}
+.days{display:grid;grid-template-columns:repeat(9,1fr);gap:8px;align-items:end;height:170px}
+.day{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:4px;height:100%;min-width:0}
+.day b{font-weight:500;font-size:13px;font-variant-numeric:tabular-nums}
+.day i{display:block;width:70%;max-width:44px;background:var(--day);border-radius:4px 4px 0 0;min-height:2px}
+.day span{font-size:12px;color:var(--mu)}
+.day.fut i{background:var(--track)} .day.fut b{color:var(--mu)}
+.legend{font-size:13px;color:var(--mu);display:flex;gap:16px;flex-wrap:wrap;margin-top:10px}
+.pill{display:inline-block;font-size:12px;padding:0 9px;border-radius:999px;border:1px solid currentColor}
+.ok{color:var(--ok)}.warn{color:var(--warn)}.bad{color:var(--bad)}.mut{color:var(--mu)}
+details{color:var(--mu)} details p{max-width:70ch}
+.err{color:var(--bad)}
+a{color:inherit}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="band">
+    <img src="../logo.svg" alt="Faculdade Vianna Júnior">
+    <div class="hd">
+      <p class="over">CPA · Comissão Própria de Avaliação</p>
+      <h1>Adesão dos docentes 2026.2</h1>
+      <p class="lede">Avaliação institucional (Eixos 1 a 5) e autoavaliação pelo corpo docente. Aplicação de 03 a 11/12/2026.</p>
+    </div>
+  </header>
+  <div>
+    <p class="take" id="take">Carregando…</p>
+    <p class="stamp" id="stamp"></p>
+  </div>
+  <section class="tiles" id="tiles"></section>
+  <section>
+    <div class="legend"><span><span class="pill ok">Boa</span> 50% ou mais</span><span><span class="pill warn">Atenção</span> de 20% a 49%</span><span><span class="pill bad">Crítica</span> abaixo de 20%</span><span><span class="pill mut">Aguardando</span> sem respostas</span></div>
+  </section>
+  <section>
+    <h2>Respostas por dia</h2>
+    <div class="card"><div class="days" id="days"></div></div>
+  </section>
+  <details>
+    <summary>Como a adesão é calculada</summary>
+    <p>Adesão = respostas ao questionário ÷ professores com disciplina ofertada em 2026.2 no Gennera (38 docentes: 29 no Direito, 7 em ADS e 6 em Administração).</p>
+    <p>O questionário é anônimo; cada docente informa só o(s) curso(s) em que leciona. Quem leciona em mais de um curso conta em cada um deles, por isso a soma dos cursos pode passar do total.</p>
+    <p><a href="../">Ver a adesão dos estudantes</a></p>
+  </details>
+</div>
+<script>
+const pct=v=>v==null?'—':(v*100).toLocaleString('pt-BR',{maximumFractionDigits:1})+'%';
+const cls=(v,n)=>v==null||n===0?'mut':v>=.5?'ok':v>=.2?'warn':'bad';
+const color=(v,n)=>({ok:'var(--ok)',warn:'var(--warn)',bad:'var(--bad)',mut:'var(--mu)'})[cls(v,n)];
+const el=(t,c,txt)=>{const e=document.createElement(t);if(c)e.className=c;if(txt!=null)e.textContent=txt;return e;};
+const meter=(v,n)=>{const m=el('div','meter'),i=el('i');i.style.width=Math.min(100,(v||0)*100)+'%';i.style.background=color(v,n);m.appendChild(i);return m;};
+const short={"Análise e Desenvolvimento de Sistemas":"ADS"};
+fetch('data.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
+  const tiles=document.getElementById('tiles');
+  const groups=[['Vianna (geral)',d.total,d.base],...d.cursos.map(c=>[short[c.curso]||c.curso,c.respostas,c.base])];
+  for(const [name,R,M] of groups){const v=M?R/M:null;
+    const t=el('div','tile');t.append(el('span','lab',name),el('span','big',pct(v)),el('span','sub',`${R} de ${M} docentes`),meter(v,R));tiles.appendChild(t);}
+  const sem=d.cursos.filter(c=>c.respostas===0).map(c=>short[c.curso]||c.curso);
+  document.getElementById('take').textContent=d.total===0?`Nenhuma resposta ainda: ${d.base} docentes convidados.`:`${d.total} de ${d.base} docentes responderam (${pct(d.total/d.base)}).`+(sem.length?` Ainda sem respostas: ${sem.join(', ')}.`:'');
+  document.getElementById('stamp').textContent=`Dados de ${d.atualizado}. ${d.fonte}`;
+  const box=document.getElementById('days');const max=Math.max(1,...d.dias.map(x=>x.respostas));
+  const hoje=d.atualizado.slice(0,5);let passou=false;
+  for(const x of d.dias){const f=passou;if(x.data===hoje)passou=true;
+    const c=el('div','day'+(f?' fut':''));const i=el('i');i.style.height=(x.respostas/max*120)+'px';
+    c.append(el('b',null,f?'':String(x.respostas)),i,el('span',null,x.data));box.appendChild(c);}
+}).catch(()=>{const t=document.getElementById('take');t.textContent='Não foi possível carregar data.json.';t.classList.add('err');});
+</script>
+</body>
+</html>
