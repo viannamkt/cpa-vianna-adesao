@@ -1,22 +1,61 @@
 {
-  "atualizado": "03/12/2026 11:15",
-  "total": 6,
+  "atualizado": "03/12/2026 13:36",
+  "total": 9,
   "base": 38,
   "cursos": [
-    {"curso": "Direito", "respostas": 4, "base": 29},
-    {"curso": "Análise e Desenvolvimento de Sistemas", "respostas": 0, "base": 7},
-    {"curso": "Administração", "respostas": 2, "base": 6}
+    {
+      "curso": "Direito",
+      "respostas": 5,
+      "base": 29
+    },
+    {
+      "curso": "Análise e Desenvolvimento de Sistemas",
+      "respostas": 2,
+      "base": 7
+    },
+    {
+      "curso": "Administração",
+      "respostas": 2,
+      "base": 6
+    }
   ],
   "dias": [
-    {"data": "03/12", "respostas": 6},
-    {"data": "04/12", "respostas": 0},
-    {"data": "05/12", "respostas": 0},
-    {"data": "06/12", "respostas": 0},
-    {"data": "07/12", "respostas": 0},
-    {"data": "08/12", "respostas": 0},
-    {"data": "09/12", "respostas": 0},
-    {"data": "10/12", "respostas": 0},
-    {"data": "11/12", "respostas": 0}
+    {
+      "data": "03/12",
+      "respostas": 9
+    },
+    {
+      "data": "04/12",
+      "respostas": 0
+    },
+    {
+      "data": "05/12",
+      "respostas": 0
+    },
+    {
+      "data": "06/12",
+      "respostas": 0
+    },
+    {
+      "data": "07/12",
+      "respostas": 0
+    },
+    {
+      "data": "08/12",
+      "respostas": 0
+    },
+    {
+      "data": "09/12",
+      "respostas": 0
+    },
+    {
+      "data": "10/12",
+      "respostas": 0
+    },
+    {
+      "data": "11/12",
+      "respostas": 0
+    }
   ],
   "fonte": "Microsoft Forms – VIANNA JÚNIOR - QUESTIONÁRIO DOCENTES - 2026.2; base: professores com oferta em 2026.2 no Gennera"
 }
