@@ -1,32 +1,32 @@
 {
-  "atualizado": "03/12/2026 13:36",
-  "total": 9,
+  "atualizado": "07/12/2026 11:23",
+  "total": 21,
   "base": 38,
   "cursos": [
     {
       "curso": "Direito",
-      "respostas": 5,
+      "respostas": 12,
       "base": 29
     },
     {
       "curso": "Análise e Desenvolvimento de Sistemas",
-      "respostas": 2,
+      "respostas": 6,
       "base": 7
     },
     {
       "curso": "Administração",
-      "respostas": 2,
+      "respostas": 7,
       "base": 6
     }
   ],
   "dias": [
     {
       "data": "03/12",
-      "respostas": 9
+      "respostas": 15
     },
     {
       "data": "04/12",
-      "respostas": 0
+      "respostas": 6
     },
     {
       "data": "05/12",
